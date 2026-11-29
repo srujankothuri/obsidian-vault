@@ -153,7 +153,7 @@ Common options: *(no options available for this command)*
 Common shortcuts:  
 • `cd` → moves to the current user’s home directory  
 • `cd ..` → moves one directory up  
-• `cd -` → returns to the previous directory
+==🔴• `cd -` → returns to the previous directory==
 
 Example:
 
