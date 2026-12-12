@@ -6,12 +6,12 @@ tags: [linux, shell, commands]
 
 ## Quick Summary
 
-| Command       | Deletes files? | Deletes empty dirs? | Deletes non-empty dirs? |
-| ------------- | -------------- | ------------------- | ----------------------- |
-| `rm`          | ✅             | ❌                  | ❌                      |
-| `rm -d`       | ✅             | ✅                  | ❌                      |
-| `rm -r`       | ✅             | ✅                  | ✅                      |
-| `rmdir`       | ❌             | ✅                  | ❌                      |
+| Command | Deletes files? | Deletes empty dirs? | Deletes non-empty dirs? |
+| ------- | -------------- | ------------------- | ----------------------- |
+| `rm`    | ✅              | ❌                   | ❌                       |
+| `rm -d` | ✅              | ✅                   | ❌                       |
+| `rm -r` | ✅              | ✅                   | ✅                       |
+| `rmdir` | ❌              | ✅                   | ❌                       |
 
 > [!warning] No trash bin
 > Neither command moves things to a Trash folder. Deleted = gone.
